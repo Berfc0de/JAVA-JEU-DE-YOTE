@@ -1,4 +1,3 @@
-// © 2026 Grâce-Esther Dietlin
 import javax.swing.*;
 import javax.swing.border.Border;
 import java.awt.*;
