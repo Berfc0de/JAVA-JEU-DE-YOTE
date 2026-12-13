@@ -47,7 +47,7 @@ public class Fenetre extends JFrame {
     pane.add(fondBouton, BorderLayout.NORTH);
 
     JLabel fondPlateau = new JLabel(new ImageIcon(
-    "C:\\Users\\Grâce-Esther\\OneDrive - LECNAM\\Images\\blog plant\\Kakap69 - Situs Slot Gacor Terpercaya Mudah Maxwin Di Kakap69.jpg"
+    "C:\\Images\\blog plant\\Kakap69 - Situs Slot Gacor Terpercaya Mudah Maxwin Di Kakap69.jpg"
 )); // Mes ajouts
     fondPlateau.setLayout(structurePlateau);
     fondPlateau.setPreferredSize(new Dimension(750, 620));
