@@ -1,4 +1,4 @@
-// © 2026 Grâce-Esther Dietlin
+
 //LA classe Case hérite de JButton, ce qui lui donne le comportement d’un bouton.
 
 // composée de plusieurs attributs.
