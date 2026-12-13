@@ -1,4 +1,3 @@
-// © 2026 Grâce-Esther Dietlin
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
