@@ -1,4 +1,3 @@
-// © 2026 Grâce-Esther Dietlin
 // les différents pions du jeu avec leurs caractéristiques, leur couleur, leur amplitude de déplacements horizontaux et verticaux pour un
 // déplacement simple (mvt) ou pour une prise (mvtPrise). Cette classe fournit un construc-
 // teur et des accesseurs
